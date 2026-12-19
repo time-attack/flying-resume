@@ -4,21 +4,21 @@
    ============================================================ */
 
 :root {
-  /* Paper — cooler, slightly muted (less yellow) */
-  --bg:#f1ede2;
-  --bg-2:#ebe5d3;
-  --paper:#faf6ec;
-  --paper-2:#f5efde;
-  --ink:#16141a;
-  --muted:#574f4a;
-  --muted-2:#7a716a;
-  --line:#d6ccb5;
-  --line-soft:#e3d9c1;
+  /* Shared cool-white document palette */
+  --bg:#f5f7f8;
+  --bg-2:#e9eef2;
+  --paper:#ffffff;
+  --paper-2:#eef2f5;
+  --ink:#17212b;
+  --muted:#53616e;
+  --muted-2:#62717c;
+  --line:#d4dfe7;
+  --line-soft:#e5ebef;
 
-  /* Accent — ember/rust instead of candy-orange */
-  --accent:#a8421d;
-  --accent-soft:#f0d7c5;
-  --accent-deep:#73270e;
+  /* Aviation blue */
+  --accent:#2459d3;
+  --accent-soft:#e6edfc;
+  --accent-deep:#1945a7;
 
   /* Semantic — slightly desaturated, more "operations dashboard" */
   --safe:#2c5e3e;
@@ -50,27 +50,14 @@ html { scroll-behavior:smooth; }
 
 body {
   margin:0;
-  background:
-    linear-gradient(180deg, #f5efe1 0%, #f7f1e3 100%);
+  background:var(--bg);
   color:var(--ink);
   font-family:'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   -webkit-font-smoothing:antialiased;
 }
 
-/* subtle paper grid behind content for that classified-file feel */
-body::before {
-  content:"";
-  position:fixed;
-  inset:0;
-  pointer-events:none;
-  z-index:0;
-  background-image:
-    linear-gradient(rgba(28,25,22,.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(28,25,22,.025) 1px, transparent 1px);
-  background-size: 28px 28px;
-  mask-image: radial-gradient(ellipse at top, rgba(0,0,0,.6), rgba(0,0,0,0) 70%);
-  -webkit-mask-image: radial-gradient(ellipse at top, rgba(0,0,0,.6), rgba(0,0,0,0) 70%);
-}
+/* Plain reading surface */
+body::before { display:none; }
 
 a { color:inherit; }
 
@@ -129,7 +116,7 @@ a { color:inherit; }
   display:inline-flex;
   align-items:center;
   gap:10px;
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:13px;
   font-weight:800;
   letter-spacing:.28em;
@@ -211,7 +198,7 @@ a { color:inherit; }
 
 .index-hero h1 {
   margin:14px 0 12px;
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:clamp(2.5rem, 7.6vw, 4.1rem);
   line-height:1;
   letter-spacing:-.028em;
@@ -349,7 +336,7 @@ a { color:inherit; }
 
 .story-card h2 {
   margin:0 0 10px;
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:1.55rem;
   line-height:1.1;
   letter-spacing:-.02em;
@@ -405,7 +392,7 @@ a { color:inherit; }
 
 .article-header h1 {
   margin:18px 0 18px;
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:clamp(2rem, 5.2vw, 3.1rem);
   line-height:1.06;
   letter-spacing:-.022em;
@@ -482,7 +469,7 @@ article > section + section::before {
 
 article h2 {
   margin:0 0 16px;
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:1.5rem;
   line-height:1.22;
   letter-spacing:-.012em;
@@ -504,7 +491,7 @@ article h2::before {
 
 article h3 {
   margin:28px 0 10px;
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:1.16rem;
   letter-spacing:-.01em;
   color:var(--ink);
@@ -522,7 +509,7 @@ article p:last-child { margin-bottom:0; }
 
 /* drop cap on first paragraph after lede */
 .dropcap::first-letter {
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:3.4rem;
   font-weight:700;
   float:left;
@@ -725,7 +712,7 @@ article section > pre {
   margin:24px 0;
   padding:14px 0 14px 22px;
   border-left:3px solid var(--accent);
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:1.28rem;
   line-height:1.45;
   letter-spacing:-.012em;
@@ -766,7 +753,7 @@ article section > pre {
   padding-top:2px;
 }
 
-.step strong { display:block; margin-bottom:4px; font-family:'Space Grotesk', sans-serif; font-size:1.04rem; }
+.step strong { display:block; margin-bottom:4px; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size:1.04rem; }
 .step p { margin:0; font-size:1rem; line-height:1.7; }
 
 /* ------------------------------------------------------------
@@ -792,7 +779,7 @@ article th, article td {
 
 article th {
   background:var(--bg-2);
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:.92rem;
   letter-spacing:.02em;
   border-bottom:1px solid var(--line);
@@ -854,7 +841,7 @@ article td code { font-size:.82em; }
 .timeline-item strong {
   display:block;
   margin-bottom:6px;
-  font-family:'Space Grotesk', sans-serif;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
   font-size:1.08rem;
 }
 
@@ -1033,3 +1020,6 @@ footer {
     transition-duration:0ms !important;
   }
 }
+
+/* Shared observation-window typography and accessible reading controls. */
+.index-hero::after{display:none}.index-hero h1,.post-header h1{font-weight:550;letter-spacing:-.03em}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.index-hero{background:transparent}.progress{background:var(--accent)}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
