@@ -63,3 +63,6 @@ body.flying .topbar{opacity:1}
 .flight-panel[data-flight-mode="takeoff"],.flight-panel[data-flight-mode="airborne"]{left:auto;right:24px;transform:none}
 @media(max-width:700px){.flight-panel{bottom:28px;gap:3px;padding:5px}.taxi-control{min-width:174px;padding-right:10px;gap:10px}.flight-panel[data-flight-mode="takeoff"],.flight-panel[data-flight-mode="airborne"]{right:14px}}
 @media(max-height:500px){.flight-panel{bottom:22px}}
+
+.identity-description .yc-topmark{width:13px;height:13px;margin-right:5px;vertical-align:-2px}
+@media(max-width:700px){.topbar .identity-description{display:block;font-size:9px;line-height:1.2;margin-top:3px}.identity-description .yc-topmark{width:10px;height:10px;margin-right:3px;vertical-align:-1px}.topbar nav{gap:12px}}

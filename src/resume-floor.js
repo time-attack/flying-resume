@@ -33,7 +33,7 @@ export function createResumeFloor(scene){
     // document, layout and scroll state. Only remove the perspective transforms.
     css.domElement.classList.add('resume-landed');css.domElement.style.visibility='visible';css.domElement.style.pointerEvents='auto';
     frame.style.pointerEvents='auto';frame.removeAttribute('aria-hidden');frame.removeAttribute('tabindex');
-    document.body.classList.add('landed');document.title='Sina Matian — Researcher & builder';history.replaceState({},'','?board');
+    document.body.classList.add('landed');document.title='Sina Matian | Product Engineer at Y Combinator';history.replaceState({},'','?board');
     frame.contentWindow?.scrollTo(0,0);
     frame.focus({preventScroll:true});frame.contentWindow?.focus();
   }};
